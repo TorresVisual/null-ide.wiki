@@ -43,11 +43,18 @@ A project's own config file always wins. The `defaultConfig` settings apply only
 |---|---|---|
 | `null.commitMessage.useClaude` | `true` | Generate messages with the Claude CLI; off builds a basic message from the diff |
 | `null.commitMessage.validation` | `warn` | Check messages against Conventional Commits |
-| `null.recentProjects.maxItems` | `20` | Unpinned projects kept in the launcher |
+| `null.recentProjects.maxItems` | `50` | Unpinned projects kept in the launcher |
 | `null.gitignore.autoUpdate` / `.autoCommit` | `true` | Auto-scan for build artifacts, and commit the `.gitignore` change |
 | `null.worktrees.copyFilesGlob` | `[]` | Untracked setup files (such as `.env`) to copy into a new worktree |
 | `null.ports.refreshInterval` | `5` | Seconds between port scans; `0` turns scanning off |
 | `null.ports.filterDevOnly` | `true` | Show only recognised dev servers |
+
+## Desktop widgets
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `null.widgets.enabled` | `false` | Write the widgets' data file while the IDE runs. Off deletes it. Set by **Null: Set Up Widgets**. |
+| `null.widgets.repos` | `[]` | Repositories (and the account they were picked under) whose issues and pull requests are shown. Private titles appear on the desktop. |
 
 ## Claude Code helpers
 
@@ -72,7 +79,7 @@ Needs `null.discord.clientId` (the Application ID from the Discord Developer Por
 
 ## Action buttons
 
-`null-actions.buttons` is an array of status-bar buttons. Edit it in the Action Buttons panel or directly in `settings.json`.
+`null-actions.buttons` is an array of status-bar buttons. Edit it in the Action Buttons panel (**Null Actions: Open Settings**, or the gear item in the status bar) or directly in `settings.json`.
 
 ## Activity, startup, sync, music
 

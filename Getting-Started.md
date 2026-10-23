@@ -2,6 +2,8 @@
 
 ## Requirements
 
+On Linux, see [Linux](Linux) for the `.deb` and tarball instead.
+
 - Windows 10 22H2 or Windows 11, x64.
 - The WebView2 runtime (part of Windows 11; Windows 10 22H2 ships it too). The installer window needs it.
 - No administrator rights, apart from one optional approval for the Windows 11 context-menu certificate.
@@ -13,12 +15,13 @@
 3. The wizard downloads the newest release and lets you pick:
    - the install folder (default `%LOCALAPPDATA%\Programs\Null IDE`)
    - shortcuts, the `PATH` entry, the Explorer context menu and file associations
+   - **Desktop widgets** (off by default): Projects, Issues and Pull Requests on the desktop, started at login
    - which built-in extensions to keep
    - a few starting settings: theme, font, auto save, format on save, update check, menu bar
 
    **Use recommended defaults** skips ahead.
 
-A portable `null-ide-win32-x64.zip` (with a `.sha256`) is also attached to each release.
+A portable `null-ide-win32-x64-<tag>.zip` (with a `.sha256`) is also attached to each release.
 
 ### Modify, repair, uninstall
 
